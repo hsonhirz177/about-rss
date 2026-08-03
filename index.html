@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي | About For Rss  </title>
+    <!-- مكتبة Tailwind CSS للتصميم العصري -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap');
+        body { font-family: 'Cairo', sans-serif; background-color: #0b0f19; color: #f3f4f6; scroll-behavior: smooth; }
+        .glass { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .glow:hover { box-shadow: 0 0 25px rgba(99, 102, 241, 0.4); }
+    </style>
+</head>
+<body class="selection:bg-indigo-500 selection:text-white">
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass border-b border-gray-800/50 px-6 py-4 flex justify-between items-center max-w-7xl mx-auto mt-4 rounded-2xl">
+        <div class="text-xl font-black bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
+            <i class="fa-solid fa-code ml-2"></i>موقعي الشخصي
+        </div>
+        <div class="hidden md:flex gap-8 text-sm text-gray-300">
+            <a href="#hero" class="hover:text-indigo-400 transition">الرئيسية</a>
+            <a href="#services" class="hover:text-indigo-400 transition">الخدمات</a>
+            <a href="#portfolio" class="hover:text-indigo-400 transition">أعمالي</a>
+            <a href="#contact" class="hover:text-indigo-400 transition">تواصل معي</a>
+        </div>
+        <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-xl text-sm font-semibold transition shadow-lg shadow-indigo-600/30">اطلب خدمتك</a>
+    </nav>
+
+    <!-- الواجهة الرئيسية (Hero Section) -->
+    <section id="hero" class="min-h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden pt-20">
+        <div class="absolute w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl -top-20 -left-20 pointer-events-none"></div>
+        <div class="absolute w-96 h-96 bg-purple-600/10 rounded-full blur-3xl -bottom-20 -right-20 pointer-events-none"></div>
+        
+        <span class="bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 px-4 py-1.5 rounded-full text-xs font-semibold mb-6 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span> متاح لاستقبال الطلبات والمشاريع الجديدة
+        </span>
+        
+        <h1 class="text-4xl md:text-6xl font-black mb-4 leading-tight">
+            أهلاً بك، أنا <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">رسس - حسون</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-400 max-w-2xl mb-8">
+            مبرمج بوتات ديسكورد محترف ومصمم سيرفرات بخبرة عالية لتحويل أفكارك إلى واقع رقمي مبهر.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 w-full justify-center max-w-md">
+            <a href="#portfolio" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 px-8 rounded-xl transition flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/30">
+                <i class="fa-solid fa-briefcase"></i> استعرض أعمالي
+            </a>
+            <a href="#services" class="glass hover:bg-gray-800 text-white font-bold py-3.5 px-8 rounded-xl transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-gear"></i> خدماتي
+            </a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات (Services Section) -->
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-black mb-3">ماذا أقدم لك؟</h2>
+            <p class="text-gray-400">خدمات احترافية مصممة خصيصاً لتلبية احتياجات مجتمعك ومشاريعك</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- خدمة 1 -->
+            <div class="glass p-8 rounded-2xl glow transition border border-gray-800">
+                <div class="w-14 h-14 bg-indigo-600/20 text-indigo-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-brands fa-discord"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">تصميم سيرفرات ديسكورد</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    تنظيم وتنسيق كامل للرتب، الغرف، الصلاحيات، وإضافة الأمان الشامل مع مظهر بصري عصري وجذاب.
+                </p>
+            </div>
+
+            <!-- خدمة 2 -->
+            <div class="glass p-8 rounded-2xl glow transition border border-gray-800">
+                <div class="w-14 h-14 bg-purple-600/20 text-purple-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">برمجة بوتات ديسكورد</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    تطوير بوتات مخصصة باستخدام Node.js و JavaScript لأنظمة التذاكر، الحماية، الألعاب، والاقتصاد.
+                </p>
+            </div>
+
+            <!-- خدمة 3 -->
+            <div class="glass p-8 rounded-2xl glow transition border border-gray-800">
+                <div class="w-14 h-14 bg-pink-600/20 text-pink-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">تصميم الهوية البصرية</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    تصميم بنرات، شعارات، وأشكال متناسقة تمنح سيرفرك هوية فريدة ومميزة بين المنافسين.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأعمال (Portfolio Section) -->
+    <section id="portfolio" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-black mb-3">معرض الأعمال</h2>
+            <p class="text-gray-400">نماذج من أحدث المشاريع والسيرفرات التي قمت بتطويرها وتصميمها</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass rounded-2xl overflow-hidden border border-gray-800 group">
+                <div class="h-48 bg-gradient-to-br from-indigo-900 to-gray-900 flex items-center justify-center text-gray-500 font-bold text-lg">
+                </div>
+                <img src=https://cdn.discordapp.com/attachments/1520222317245108325/1533679842287943751/112.png?ex=6a715e28&is=6a700ca8&hm=038226940627621930bd32e8eacf55fc46dcbda091d7a262667d0fa93b1c8016
+                <div class="p-6">
+                    <span class="text-xs text-indigo-400 font-semibold bg-indigo-500/10 px-3 py-1 rounded-full">سيرفر ديسكورد تجاري</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">سيرفر مجتمعي احترافي</h3>
+                    <p class="text-gray-400 text-sm mb-4">تصميم واجهة متكاملة، توزيع رتب احترافي، وربط بوتات مخصصة لإدارة المجتمع.</p>
+                </div>
+            </div>
+
+            <div class="glass rounded-2xl overflow-hidden border border-gray-800 group">
+                <div class="h-48 bg-gradient-to-br from-purple-900 to-gray-900 flex items-center justify-center text-gray-500 font-bold text-lg">
+                </div>
+                <img src=https://cdn.discordapp.com/attachments/1532193464840618137/1533680448180457562/image.png?ex=6a715eb9&is=6a700d39&hm=d361b06026a393bb4d542e97dc711a5bd0b68e0a37ff3e54c4a9165da92d2abe
+                <div class="p-6">
+                    <span class="text-xs text-purple-400 font-semibold bg-purple-500/10 px-3 py-1 rounded-full">بوت مخصص (Node.js)</span>
+                    <h3 class="text-xl font-bold mt-3 mb-2">نظام الاقتصاد والتذاكر المتقدم</h3>
+                    <p class="text-gray-400 text-sm mb-4">برمجة بوت متكامل يدعم الأوامر التفاعلية لوجستياً وإدارياً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل (Contact Section) -->
+    <section id="contact" class="py-24 px-6 max-w-4xl mx-auto text-center relative">
+        <div class="glass p-12 rounded-3xl border border-gray-800 shadow-2xl">
+            <h2 class="text-3xl md:text-4xl font-black mb-4">جاهز لبدء مشروعك القادم؟</h2>
+            <p class="text-gray-400 mb-8 max-w-xl mx-auto">تواصل معي مباشرة عبر ديسكورد لمناقشة فكرتك وتحويلها إلى حقيقة.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://discord.com" target="_blank" class="bg-[#5865F2] hover:bg-[#4752C4] text-white font-bold py-3.5 px-6 rounded-xl transition flex items-center gap-3">
+                    <i class="fa-brands fa-discord text-xl"></i> للتواصل عبر الدسكورد يوزر بتاعي : y5tt_
+                </a>
+        
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="py-8 text-center text-sm text-gray-500 border-t border-gray-900">
+        <p>جميع الحقوق محفوظة &copy; 2026 - تصميم وبرمجة [Rss]</p>
+    </footer>
+
+</body>
+<script>
+    // التحقق مما إذا كان الزائر قد دخل الموقع من قبل
+    if (!localStorage.getItem('hasVisited')) {
+        // إذا لم يدخل من قبل، نزيد العدد بواحدة
+        let visits = localStorage.getItem('visitCount') || 100; // ابدأ من رقم افتراضي مثلاً 100
+        visits = parseInt(visits) + 1;
+        localStorage.setItem('visitCount', visits);
+        
+        // تسجيل أن هذا الجهاز قد زار الموقع
+        localStorage.setItem('hasVisited', 'true');
+    }
+
+    // عرض العدد في الموقع (تأكد من وجود عنصر يحمل هذا الـ ID في صفحتك)
+    // document.getElementById('visitor-count').innerText = localStorage.getItem('visitCount');
+</script>
+</html>
